@@ -1,28 +1,43 @@
-# Sanan Akther
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/map_phone.svg">
+  <img alt="Sanan Akther. AI and MCP: germany-jobs-mcp searching 160 boards, and n8n LLM workflows at Mercedes-Benz with 330 tests. Testing at Mercedes-Benz: ECU flashing from 20 to 7 minutes and a flash test dashboard that shows four report formats in one view. Research: CT reconstruction from 57 to about 2 minutes on the GPU, and a study on stage fright in VR published at ISMAR 2024. Web and open source: a live clinic booking site with its staff app, and a merged pull request in Kilo Code." src="assets/map.svg" width="760">
+</picture>
 
-I'm finishing an M.Sc. in Computer Science at the University of Stuttgart in December 2026. I like finding out why something fails and then writing the tool that catches it next time.
+M.Sc. Computer Science student in Stuttgart (December 2026), looking for a full-time software job in Germany. Reach me on [LinkedIn](https://linkedin.com/in/sananakther).
 
-From March 2025 to December 2026 I was a working student in software test and diagnostics at Mercedes-Benz, where I automated ECU flashing with TRACE32 and cut the bootloader flashing time from 20 to 7 minutes.
+**Projects:** [germany-jobs-mcp](https://github.com/sananakther6642/germany-jobs-mcp), [GraphLex AI](https://github.com/sananakther6642/GraphLex-AI), [resume tailor](https://github.com/sananakther6642/n8n-resume-builder), [CT on the GPU](https://github.com/sananakther6642/CTreconstruction_GPU), [VR study](https://github.com/sananakther6642/Stage-Fright-Light-VR-Project), [job tracker](https://github.com/sananakther6642/JobApplicatonTracker), [test analytics](https://github.com/sananakther6642/test-analytics-platform) (in progress).
 
-## Projects
+<details>
+<summary>More about my work</summary>
 
-**[germany-jobs-mcp](https://github.com/sananakther6642/germany-jobs-mcp)**: a job search server for AI assistants, on [PyPI](https://pypi.org/project/germany-jobs-mcp/) and the MCP Registry. It searches 160 company career boards and two job sites and flags ads that require German.
+#### <img src="assets/line_ai.svg" width="34" height="14" alt=""> AI and MCP
 
-**[CT volume reconstruction on the GPU](https://github.com/sananakther6642/CTreconstruction_GPU)**: a team project in C and OpenCL that took a large reconstruction from 57 minutes on the CPU to about 2 on the GPU.
+- [germany-jobs-mcp](https://github.com/sananakther6642/germany-jobs-mcp), a job search server for AI assistants
+- n8n workflows where a person approves before anything is created
+- A voice-to-robot server that asks back when a command is unclear
 
-**[GraphLex AI](https://github.com/sananakther6642/GraphLex-AI)**: answers questions about PDFs with models that run on your own machine (LangGraph, Qdrant, Ollama).
+#### <img src="assets/line_testing.svg" width="34" height="14" alt=""> Testing at Mercedes-Benz, 2025 to 2026
 
-**[Test analytics platform](https://github.com/sananakther6642/test-analytics-platform)** (in progress): upload a test report and see pass/fail charts, trends and flaky tests. All its data is made up for the project.
+- ECU test benches and Hardware-in-the-Loop tests with CANoe
+- Automated flashing with TRACE32
+- Traced a boot failure to a wrong boot configuration
 
-## Open source and research
+#### <img src="assets/line_research.svg" width="34" height="14" alt=""> Research
 
-- [Clearer quota error messages in Kilo Code](https://github.com/Kilo-Org/kilocode/pull/9497), a merged pull request to its VS Code extension
-- Co-author of "Combating Stage Fright in VR using Gradual Lighting", IEEE ISMAR-Adjunct 2024 ([project code](https://github.com/sananakther6642/Stage-Fright-Light-VR-Project))
+- Student research assistant: VR environments in Unity
+- Thesis: steering several robots with mixed reality and voice
+- [ISMAR 2024 paper](https://github.com/sananakther6642/Stage-Fright-Light-VR-Project) on stage fright in VR, as co-author
 
-## Tools I use
+#### <img src="assets/line_web.svg" width="34" height="14" alt=""> Web and open source
 
-Python, C++, C, TypeScript, SQL, GitLab CI, Jenkins, Docker, Linux
+- Website, booking and staff app for a clinic
+- [Merged pull request](https://github.com/Kilo-Org/kilocode/pull/9497) in Kilo Code
 
-## Contact
+#### Tools and education
 
-[LinkedIn](https://linkedin.com/in/sananakther)
+Python, C++, C, TypeScript, SQL, TRACE32, CANoe, GitLab CI, Jenkins, Docker, Linux
+
+M.Sc. Computer Science, University of Stuttgart<br>
+B.E. Computer Science, Visvesvaraya Technological University, 8.08/10
+
+</details>
